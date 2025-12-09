@@ -2,8 +2,7 @@ import star from "./assets/image/icon-star.svg";
 import colton from "./assets/image/image-colton.jpg";
 import irene from "./assets/image/image-irene.jpg";
 import anne from "./assets/image/image-anne.jpg";
-import pt from "./assets/image/bg-pattern-top-desktop.svg";
-import pb from "./assets/image/bg-pattern-bottom-desktop.svg";
+
 import "./App.css";
 
 function App() {
